@@ -4,10 +4,15 @@ public class main {
 
     public  static void main(String[] args) {
 
-        System.out.println("");
         Scanner sc = new Scanner(System.in);
 
-        int a = sc.nextInt();
+        int contadorNumero = 0;
+
+        while (contadorNumero <= 10) {
+            System.out.println(contadorNumero);
+            contadorNumero += 3;
+        }
+
         sc.close();
     }
 }
